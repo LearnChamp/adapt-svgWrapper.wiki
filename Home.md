@@ -1,5 +1,8 @@
 # Animation snippets
 
+Copy and paste animations inspired by [Animate.css](https://daneden.github.io/animate.css/)    
+This example should help you get started with animations. You will need to tweak the values to match your svg content. 
+
 ## Fading Entrances
 <details>
 <summary>fadeIn</summary>
@@ -525,7 +528,3 @@
 <tr><td>Easing:</td><td>easeout</td></tr>
 </table>
 </details>
-
-***
-
-## Attention Seekers
