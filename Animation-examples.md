@@ -4,34 +4,93 @@
 <details>
 <summary>fadeIn</summary>
 <table>
-<tr>
-<th colspan="1">Initial</th>
-<th colspan="2">Animation State</th>
-</tr>
-<tr>
-<td rowspan="4">
+<tr><th colspan="1">Initial</th><th colspan="2">Animation State</th></tr>
+<tr><td rowspan="4">
 <pre>{
     "opacity": 0
-}</pre>
-</td>
-<td>CSS Attributes:</td>
+}</pre></td><td>CSS Attributes:</td>
 <td><pre>{
     "opacity": 1
-}</pre></td>
-</tr>
-<tr>
-<td>Duration:</td>
-<td>400</td>
-</tr>
-</tr>
-<tr>
-<td>Delay:</td>
-<td>0</td>
-</tr>
-<tr>
-<td>Easing:</td>
-<td>easeinout</td>
-</tr>
+}</pre></td></tr>
+<tr><td>Duration:</td><td>400</td></tr>
+<tr><td>Delay:</td><td>0</td></tr>
+<tr><td>Easing:</td><td>easeinout</td></tr>
+</table>
+</details>
+
+<details>
+<summary>fadeInDown</summary>
+<table>
+<tr><th colspan="1">Initial</th><th colspan="2">Animation State</th></tr>
+<tr><td rowspan="4">
+<pre>{
+    "opacity": 0,
+    "transform": "t0,-100"
+}</pre></td><td>CSS Attributes:</td>
+<td><pre>{
+    "opacity": 1,
+    "transform": "t0,0"
+}</pre></td></tr>
+<tr><td>Duration:</td><td>400</td></tr>
+<tr><td>Delay:</td><td>0</td></tr>
+<tr><td>Easing:</td><td>easeinout</td></tr>
+</table>
+</details>
+
+<details>
+<summary>fadeInLeft</summary>
+<table>
+<tr><th colspan="1">Initial</th><th colspan="2">Animation State</th></tr>
+<tr><td rowspan="4">
+<pre>{
+    "opacity": 0,
+    "transform": "t-100,0"
+}</pre></td><td>CSS Attributes:</td>
+<td><pre>{
+    "opacity": 1,
+    "transform": "t0,0"
+}</pre></td></tr>
+<tr><td>Duration:</td><td>400</td></tr>
+<tr><td>Delay:</td><td>0</td></tr>
+<tr><td>Easing:</td><td>easeinout</td></tr>
+</table>
+</details>
+
+<details>
+<summary>fadeInRight</summary>
+<table>
+<tr><th colspan="1">Initial</th><th colspan="2">Animation State</th></tr>
+<tr><td rowspan="4">
+<pre>{
+    "opacity": 0,
+    "transform": "t100,0"
+}</pre></td><td>CSS Attributes:</td>
+<td><pre>{
+    "opacity": 1,
+    "transform": "t0,0"
+}</pre></td></tr>
+<tr><td>Duration:</td><td>400</td></tr>
+<tr><td>Delay:</td><td>0</td></tr>
+<tr><td>Easing:</td><td>easeinout</td></tr>
+</table>
+</details>
+
+<details>
+<summary>fadeInUp</summary>
+<table>
+<tr><th colspan="1">Initial</th><th colspan="2">Animation State</th></tr>
+<tr><td rowspan="4">
+<pre>{
+    "opacity": 0,
+    "transform": "t0,100"
+}</pre></td><td>CSS Attributes:</td>
+<td><pre>{
+    "opacity": 1,
+    "transform": "t0,0"
+}</pre></td></tr>
+<tr><td>Duration:</td><td>400</td></tr>
+<tr><td>Delay:</td><td>0</td></tr>
+<tr><td>Easing:</td><td>easeinout</td></tr>
 </table>
 </details>
 
@@ -39,34 +98,93 @@
 <details>
 <summary>fadeOut</summary>
 <table>
-<tr>
-<th colspan="1">Initial</th>
-<th colspan="2">Animation State</th>
-</tr>
-<tr>
-<td rowspan="4">
+<tr><th colspan="1">Initial</th><th colspan="2">Animation State</th></tr>
+<tr><td rowspan="4">
 <pre>{
     "opacity": 1
-}</pre>
-</td>
-<td>CSS Attributes:</td>
+}</pre></td><td>CSS Attributes:</td>
 <td><pre>{
     "opacity": 0
-}</pre></td>
-</tr>
-<tr>
-<td>Duration:</td>
-<td>400</td>
-</tr>
-</tr>
-<tr>
-<td>Delay:</td>
-<td>0</td>
-</tr>
-<tr>
-<td>Easing:</td>
-<td>easeinout</td>
-</tr>
+}</pre></td></tr>
+<tr><td>Duration:</td><td>400</td></tr>
+<tr><td>Delay:</td><td>0</td></tr>
+<tr><td>Easing:</td><td>easeinout</td></tr>
+</table>
+</details>
+
+<details>
+<summary>fadeOutDown</summary>
+<table>
+<tr><th colspan="1">Initial</th><th colspan="2">Animation State</th></tr>
+<tr><td rowspan="4">
+<pre>{
+    "opacity": 1,
+    "transform": "t0,0"
+}</pre></td><td>CSS Attributes:</td>
+<td><pre>{
+    "opacity": 0,
+    "transform": "t0,100"
+}</pre></td></tr>
+<tr><td>Duration:</td><td>400</td></tr>
+<tr><td>Delay:</td><td>0</td></tr>
+<tr><td>Easing:</td><td>easeinout</td></tr>
+</table>
+</details>
+
+<details>
+<summary>fadeOutLeft</summary>
+<table>
+<tr><th colspan="1">Initial</th><th colspan="2">Animation State</th></tr>
+<tr><td rowspan="4">
+<pre>{
+    "opacity": 1,
+    "transform": "t0,0"
+}</pre></td><td>CSS Attributes:</td>
+<td><pre>{
+    "opacity": 0,
+    "transform": "t-100,0"
+}</pre></td></tr>
+<tr><td>Duration:</td><td>400</td></tr>
+<tr><td>Delay:</td><td>0</td></tr>
+<tr><td>Easing:</td><td>easeinout</td></tr>
+</table>
+</details>
+
+<details>
+<summary>fadeOutRight</summary>
+<table>
+<tr><th colspan="1">Initial</th><th colspan="2">Animation State</th></tr>
+<tr><td rowspan="4">
+<pre>{
+    "opacity": 1,
+    "transform": "t0,0"
+}</pre></td><td>CSS Attributes:</td>
+<td><pre>{
+    "opacity": 0,
+    "transform": "t100,0"
+}</pre></td></tr>
+<tr><td>Duration:</td><td>400</td></tr>
+<tr><td>Delay:</td><td>0</td></tr>
+<tr><td>Easing:</td><td>easeinout</td></tr>
+</table>
+</details>
+
+<details>
+<summary>fadeOutUp</summary>
+<table>
+<tr><th colspan="1">Initial</th><th colspan="2">Animation State</th></tr>
+<tr><td rowspan="4">
+<pre>{
+    "opacity": 1,
+    "transform": "t0,0"
+}</pre></td><td>CSS Attributes:</td>
+<td><pre>{
+    "opacity": 0,
+    "transform": "t0,-100"
+}</pre></td></tr>
+<tr><td>Duration:</td><td>400</td></tr>
+<tr><td>Delay:</td><td>0</td></tr>
+<tr><td>Easing:</td><td>easeinout</td></tr>
 </table>
 </details>
 
