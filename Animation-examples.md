@@ -192,7 +192,143 @@
 
 ## Sliding Entrances
 
+<details>
+<summary>slideInUp</summary>
+<table>
+<tr><th colspan="1">Initial</th><th colspan="2">Animation State</th></tr>
+<tr><td rowspan="4">
+<pre>{
+    "transform": "t0,100"
+}</pre></td><td>CSS Attributes:</td>
+<td><pre>{
+    "transform": "t0,0"
+}</pre></td></tr>
+<tr><td>Duration:</td><td>400</td></tr>
+<tr><td>Delay:</td><td>0</td></tr>
+<tr><td>Easing:</td><td>easeinout</td></tr>
+</table>
+</details>
+
+<details>
+<summary>slideInDown</summary>
+<table>
+<tr><th colspan="1">Initial</th><th colspan="2">Animation State</th></tr>
+<tr><td rowspan="4">
+<pre>{
+    "transform": "t0,-100"
+}</pre></td><td>CSS Attributes:</td>
+<td><pre>{
+    "transform": "t0,0"
+}</pre></td></tr>
+<tr><td>Duration:</td><td>400</td></tr>
+<tr><td>Delay:</td><td>0</td></tr>
+<tr><td>Easing:</td><td>easeinout</td></tr>
+</table>
+</details>
+
+<details>
+<summary>slideInLeft</summary>
+<table>
+<tr><th colspan="1">Initial</th><th colspan="2">Animation State</th></tr>
+<tr><td rowspan="4">
+<pre>{
+    "transform": "t-100,0"
+}</pre></td><td>CSS Attributes:</td>
+<td><pre>{
+    "transform": "t0,0"
+}</pre></td></tr>
+<tr><td>Duration:</td><td>400</td></tr>
+<tr><td>Delay:</td><td>0</td></tr>
+<tr><td>Easing:</td><td>easeinout</td></tr>
+</table>
+</details>
+
+<details>
+<summary>slideInRight</summary>
+<table>
+<tr><th colspan="1">Initial</th><th colspan="2">Animation State</th></tr>
+<tr><td rowspan="4">
+<pre>{
+    "transform": "t100,0"
+}</pre></td><td>CSS Attributes:</td>
+<td><pre>{
+    "transform": "t0,0"
+}</pre></td></tr>
+<tr><td>Duration:</td><td>400</td></tr>
+<tr><td>Delay:</td><td>0</td></tr>
+<tr><td>Easing:</td><td>easeinout</td></tr>
+</table>
+</details>
+
 ## Sliding Exits
+
+<details>
+<summary>slideOutUp</summary>
+<table>
+<tr><th colspan="1">Initial</th><th colspan="2">Animation State</th></tr>
+<tr><td rowspan="4">
+<pre>{
+    "transform": "t0,0"
+}</pre></td><td>CSS Attributes:</td>
+<td><pre>{
+    "transform": "t0,-100"
+}</pre></td></tr>
+<tr><td>Duration:</td><td>400</td></tr>
+<tr><td>Delay:</td><td>0</td></tr>
+<tr><td>Easing:</td><td>easeinout</td></tr>
+</table>
+</details>
+
+<details>
+<summary>slideOutDown</summary>
+<table>
+<tr><th colspan="1">Initial</th><th colspan="2">Animation State</th></tr>
+<tr><td rowspan="4">
+<pre>{
+    "transform": "t0,0"
+}</pre></td><td>CSS Attributes:</td>
+<td><pre>{
+    "transform": "t0,100"
+}</pre></td></tr>
+<tr><td>Duration:</td><td>400</td></tr>
+<tr><td>Delay:</td><td>0</td></tr>
+<tr><td>Easing:</td><td>easeinout</td></tr>
+</table>
+</details>
+
+<details>
+<summary>slideOutLeft</summary>
+<table>
+<tr><th colspan="1">Initial</th><th colspan="2">Animation State</th></tr>
+<tr><td rowspan="4">
+<pre>{
+    "transform": "t0,0"
+}</pre></td><td>CSS Attributes:</td>
+<td><pre>{
+    "transform": "t-100,0"
+}</pre></td></tr>
+<tr><td>Duration:</td><td>400</td></tr>
+<tr><td>Delay:</td><td>0</td></tr>
+<tr><td>Easing:</td><td>easeinout</td></tr>
+</table>
+</details>
+
+<details>
+<summary>slideOutRight</summary>
+<table>
+<tr><th colspan="1">Initial</th><th colspan="2">Animation State</th></tr>
+<tr><td rowspan="4">
+<pre>{
+    "transform": "t0,0"
+}</pre></td><td>CSS Attributes:</td>
+<td><pre>{
+    "transform": "t100,0"
+}</pre></td></tr>
+<tr><td>Duration:</td><td>400</td></tr>
+<tr><td>Delay:</td><td>0</td></tr>
+<tr><td>Easing:</td><td>easeinout</td></tr>
+</table>
+</details>
 
 ***
 
