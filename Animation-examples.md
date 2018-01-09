@@ -334,7 +334,197 @@
 
 ## Zoom Entrances
 
+<details>
+<summary>zoomIn</summary>
+<table>
+<tr><th colspan="1">Initial</th><th colspan="2">Animation State</th></tr>
+<tr><td rowspan="4">
+<pre>{
+    "opacity": 0,
+    "transform": "s0.3"
+}</pre></td><td>CSS Attributes:</td>
+<td><pre>{
+    "opacity": 1,
+    "transform": "s1"
+}</pre></td></tr>
+<tr><td>Duration:</td><td>400</td></tr>
+<tr><td>Delay:</td><td>0</td></tr>
+<tr><td>Easing:</td><td>easeout</td></tr>
+</table>
+</details>
+
+<details>
+<summary>zoomInDown</summary>
+<table>
+<tr><th colspan="1">Initial</th><th colspan="2">Animation State</th></tr>
+<tr><td rowspan="4">
+<pre>{
+    "opacity": 0,
+    "transform": "t0,-300 s0.3"
+}</pre></td><td>CSS Attributes:</td>
+<td><pre>{
+    "opacity": 1,
+    "transform": "t0,0 s1"
+}</pre></td></tr>
+<tr><td>Duration:</td><td>400</td></tr>
+<tr><td>Delay:</td><td>0</td></tr>
+<tr><td>Easing:</td><td>easeout</td></tr>
+</table>
+</details>
+
+<details>
+<summary>zoomInUp</summary>
+<table>
+<tr><th colspan="1">Initial</th><th colspan="2">Animation State</th></tr>
+<tr><td rowspan="4">
+<pre>{
+    "opacity": 0,
+    "transform": "t0,300 s0.3"
+}</pre></td><td>CSS Attributes:</td>
+<td><pre>{
+    "opacity": 1,
+    "transform": "t0,0 s1"
+}</pre></td></tr>
+<tr><td>Duration:</td><td>400</td></tr>
+<tr><td>Delay:</td><td>0</td></tr>
+<tr><td>Easing:</td><td>easeout</td></tr>
+</table>
+</details>
+
+<details>
+<summary>zoomInLeft</summary>
+<table>
+<tr><th colspan="1">Initial</th><th colspan="2">Animation State</th></tr>
+<tr><td rowspan="4">
+<pre>{
+    "opacity": 0,
+    "transform": "t-300,0 s0.3"
+}</pre></td><td>CSS Attributes:</td>
+<td><pre>{
+    "opacity": 1,
+    "transform": "t0,0 s1"
+}</pre></td></tr>
+<tr><td>Duration:</td><td>400</td></tr>
+<tr><td>Delay:</td><td>0</td></tr>
+<tr><td>Easing:</td><td>easeout</td></tr>
+</table>
+</details>
+
+<details>
+<summary>zoomInRight</summary>
+<table>
+<tr><th colspan="1">Initial</th><th colspan="2">Animation State</th></tr>
+<tr><td rowspan="4">
+<pre>{
+    "opacity": 0,
+    "transform": "t300,0 s0.3"
+}</pre></td><td>CSS Attributes:</td>
+<td><pre>{
+    "opacity": 1,
+    "transform": "t0,0 s1"
+}</pre></td></tr>
+<tr><td>Duration:</td><td>400</td></tr>
+<tr><td>Delay:</td><td>0</td></tr>
+<tr><td>Easing:</td><td>easeout</td></tr>
+</table>
+</details>
+
 ## Zoom Exits
+
+<details>
+<summary>zoomOut</summary>
+<table>
+<tr><th colspan="1">Initial</th><th colspan="2">Animation State</th></tr>
+<tr><td rowspan="4">
+<pre>{
+    "opacity": 1,
+    "transform": "s1"
+}</pre></td><td>CSS Attributes:</td>
+<td><pre>{
+    "opacity": 0,
+    "transform": "s0.3"
+}</pre></td></tr>
+<tr><td>Duration:</td><td>400</td></tr>
+<tr><td>Delay:</td><td>0</td></tr>
+<tr><td>Easing:</td><td>easeout</td></tr>
+</table>
+</details>
+
+<details>
+<summary>zoomOutDown</summary>
+<table>
+<tr><th colspan="1">Initial</th><th colspan="2">Animation State</th></tr>
+<tr><td rowspan="4">
+<pre>{
+    "opacity": 1,
+    "transform": "t0,0 s1"
+}</pre></td><td>CSS Attributes:</td>
+<td><pre>{
+    "opacity": 0,
+    "transform": "t0,300 s0.3"
+}</pre></td></tr>
+<tr><td>Duration:</td><td>400</td></tr>
+<tr><td>Delay:</td><td>0</td></tr>
+<tr><td>Easing:</td><td>easeout</td></tr>
+</table>
+</details>
+
+<details>
+<summary>zoomOutUp</summary>
+<table>
+<tr><th colspan="1">Initial</th><th colspan="2">Animation State</th></tr>
+<tr><td rowspan="4">
+<pre>{
+    "opacity": 1,
+    "transform": "t0,0 s1"
+}</pre></td><td>CSS Attributes:</td>
+<td><pre>{
+    "opacity": 0,
+    "transform": "t0,-300 s0.3"
+}</pre></td></tr>
+<tr><td>Duration:</td><td>400</td></tr>
+<tr><td>Delay:</td><td>0</td></tr>
+<tr><td>Easing:</td><td>easeout</td></tr>
+</table>
+</details>
+
+<details>
+<summary>zoomOutLeft</summary>
+<table>
+<tr><th colspan="1">Initial</th><th colspan="2">Animation State</th></tr>
+<tr><td rowspan="4">
+<pre>{
+    "opacity": 1,
+    "transform": "t0,0 s1"
+}</pre></td><td>CSS Attributes:</td>
+<td><pre>{
+    "opacity": 0,
+    "transform": "t-300,0 s0.3"
+}</pre></td></tr>
+<tr><td>Duration:</td><td>400</td></tr>
+<tr><td>Delay:</td><td>0</td></tr>
+<tr><td>Easing:</td><td>easeout</td></tr>
+</table>
+</details>
+
+<details>
+<summary>zoomOutRight</summary>
+<table>
+<tr><th colspan="1">Initial</th><th colspan="2">Animation State</th></tr>
+<tr><td rowspan="4">
+<pre>{
+    "opacity": 1,
+    "transform": "t0,0 s1"
+}</pre></td><td>CSS Attributes:</td>
+<td><pre>{
+    "opacity": 0,
+    "transform": "t300,0 s0.3"
+}</pre></td></tr>
+<tr><td>Duration:</td><td>400</td></tr>
+<tr><td>Delay:</td><td>0</td></tr>
+<tr><td>Easing:</td><td>easeout</td></tr>
+</table>
+</details>
 
 ***
 
